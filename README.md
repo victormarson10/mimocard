@@ -407,7 +407,7 @@ Trocar o mock por um provedor real significa criar outro adapter de `ProvedorBaa
 | Backend | Java 25, Spring Boot 4.1, Spring Security (JWT), Flyway, Spring Data JPA, MapStruct | Serviço de notificação e auditoria |
 | Dados | PostgreSQL | Redis, MongoDB, pgvector |
 | Mensageria | Outbox no PostgreSQL | Kafka na Fase 3d, com retentativas e DLQ. Amazon SQS na ida para a AWS, se compensar |
-| Qualidade | JUnit 5, Mockito, Testcontainers, GitHub Actions | Análise estática, Prometheus e Grafana |
+| Qualidade | JUnit 6, ArchUnit, Mockito, Testcontainers, GitHub Actions | Análise estática, Prometheus e Grafana |
 | Infra local | Docker Compose, Mailpit | Kafka e demais serviços |
 | Nuvem | | AWS |
 | Frontend | | Next.js, TypeScript, Tailwind |
